@@ -1,0 +1,17 @@
+指揮官 commander-dispatch — Claude Skill（治理系統 Pro 外掛）使用授權
+
+原始創作者：LI WEI（治理系統 Pro 開發者）
+
+你可以：
+- 自己使用本 Skill。
+- 依自己的需要修改。
+
+條件：
+- 修改後的版本，或把它（原版或修改版）提供給別人時，必須保留本 LICENSE.txt 與「原始創作者：LI WEI」這一行，不能刪除，也不能改成別人的名字。
+- 本 Skill 需搭配治理系統 Pro 使用；工單授權、驗證與裁定以 Pro 為準。
+
+本 Skill 依現狀提供，不保證一定有效；使用結果由使用者自行確認與負責。
+
+Original author: LI WEI (developer of 治理系統 Pro / Governance System Pro)
+
+You may use and modify this Skill. Any modified version, and any copy (original or modified) you give to others, must keep this file and the line "Original author: LI WEI". Do not remove it or replace it with another name. This Skill requires Governance System Pro; ticket authorization, verification and decisions follow Pro. Provided as is, without warranty.
